@@ -1,0 +1,5 @@
+PASS: static web assets served
+PASS: create and priority calculation over HTTP
+PASS: API error handling
+PASS: resolution workflow and dashboard statistics
+PASS: data survives server restart

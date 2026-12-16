@@ -1,0 +1,15 @@
+PASS: initial score
+PASS: critical classification
+PASS: critical SLA
+PASS: overdue detection
+PASS: score cap
+PASS: reject invalid transition
+PASS: require resolution note
+PASS: resolved not overdue
+PASS: audit log retained
+PASS: low classification
+PASS: aging bonus
+PASS: priority ordering
+PASS: validate severity
+PASS: persistence round trip
+14 tests passed.
