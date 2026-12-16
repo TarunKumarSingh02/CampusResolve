@@ -56,3 +56,13 @@ On Windows use `src\campus\*.java` in the compile command. Python is needed only
 
 ### Scope and limitations
 This is a functional local prototype, not a production campus system. It uses the JDK HTTP server, not Spring Boot. The student/admin actions share one interface with no authentication or authorization. The file store is intended for one running process and small data volumes; it is not a relational database. Priority rules are manually chosen and not trained AI/ML; real weights and SLA targets require stakeholder evaluation. Students self-report severity/impact; no moderation, real notification delivery, or attachment support is implemented. Audit entries record actions but not authenticated actor identities and are not tamper-proof. Do not expose the server externally or enter real personal information. For production, use Spring Boot, a relational database, authenticated role-based access, proper CSRF protection, TLS, backups and institutional privacy controls.
+## Application Screenshots
+
+### Complaint Management Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Successful Complaint Resolution
+
+![Resolved Tickets](screenshots/resolved-tickets.png)
+
